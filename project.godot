@@ -31,7 +31,8 @@ window/stretch/mode="viewport"
 [file_customization]
 
 folder_colors={
-"res://test/": "gray"
+"res://test/": "gray",
+"res://tests_maps/": "orange"
 }
 
 [filesystem]

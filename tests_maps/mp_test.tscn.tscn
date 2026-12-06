@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://dsbh36rqy7bff"]
+
+[ext_resource type="Script" uid="uid://cg73hf0qk212a" path="res://mp_test.gd" id="1_yp8q7"]
+[ext_resource type="PackedScene" uid="uid://g3sacv8641pd" path="res://entities/player/player.tscn" id="2_1byvb"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_jv1ba"]
+size = Vector3(38.99829, 1, 37.86322)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1byvb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yp8q7"]
+albedo_color = Color(0.42745098, 0.22745098, 0.3019608, 1)
+albedo_texture = SubResource("AtlasTexture_1byvb")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_15dgb"]
+data = PackedVector3Array(-19.4991, 0.5, 18.931599, 19.4991, 0.5, 18.931599, -19.4991, -0.5, 18.931599, 19.4991, 0.5, 18.931599, 19.4991, -0.5, 18.931599, -19.4991, -0.5, 18.931599, 19.4991, 0.5, -18.931599, -19.4991, 0.5, -18.931599, 19.4991, -0.5, -18.931599, -19.4991, 0.5, -18.931599, -19.4991, -0.5, -18.931599, 19.4991, -0.5, -18.931599, 19.4991, 0.5, 18.931599, 19.4991, 0.5, -18.931599, 19.4991, -0.5, 18.931599, 19.4991, 0.5, -18.931599, 19.4991, -0.5, -18.931599, 19.4991, -0.5, 18.931599, -19.4991, 0.5, -18.931599, -19.4991, 0.5, 18.931599, -19.4991, -0.5, -18.931599, -19.4991, 0.5, 18.931599, -19.4991, -0.5, 18.931599, -19.4991, -0.5, -18.931599, 19.4991, 0.5, 18.931599, -19.4991, 0.5, 18.931599, 19.4991, 0.5, -18.931599, -19.4991, 0.5, 18.931599, -19.4991, 0.5, -18.931599, 19.4991, 0.5, -18.931599, -19.4991, -0.5, 18.931599, 19.4991, -0.5, 18.931599, -19.4991, -0.5, -18.931599, 19.4991, -0.5, 18.931599, 19.4991, -0.5, -18.931599, -19.4991, -0.5, -18.931599)
+
+[sub_resource type="Environment" id="Environment_jv1ba"]
+
+[node name="mp_test" type="Node3D" unique_id=404266692]
+script = ExtResource("1_yp8q7")
+player_scene = ExtResource("2_1byvb")
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=1392220734]
+_spawnable_scenes = PackedStringArray("uid://g3sacv8641pd")
+spawn_path = NodePath("..")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=456960074]
+
+[node name="HostButton" type="Button" parent="CanvasLayer" unique_id=900181149]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -47.0
+offset_top = 51.0
+offset_right = 44.0
+offset_bottom = 82.0
+grow_horizontal = 2
+text = "Захостить
+"
+
+[node name="JoinButton" type="Button" parent="CanvasLayer" unique_id=37172346]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -67.0
+offset_top = -170.0
+offset_right = 68.0
+offset_bottom = -139.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Присоединится"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=964669837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.057531357, -0.5611713, 0.015262365)
+mesh = SubResource("BoxMesh_jv1ba")
+surface_material_override/0 = SubResource("StandardMaterial3D_yp8q7")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=41343019]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=1448427106]
+shape = SubResource("ConcavePolygonShape3D_15dgb")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1052562351]
+environment = SubResource("Environment_jv1ba")
+
+[node name="AreaLight3D" type="AreaLight3D" parent="WorldEnvironment" unique_id=1828602841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.089873, 0)
