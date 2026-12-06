@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://dsbh36rqy7bff"]
 
-[ext_resource type="Script" uid="uid://cg73hf0qk212a" path="res://mp_test.gd" id="1_yp8q7"]
-[ext_resource type="PackedScene" uid="uid://g3sacv8641pd" path="res://entities/player/player.tscn" id="2_1byvb"]
+[ext_resource type="Script" uid="uid://cg73hf0qk212a" path="res://mp_test.gd" id="1_tdpew"]
+[ext_resource type="PackedScene" uid="uid://g3sacv8641pd" path="res://entities/player/player.tscn" id="2_wedyb"]
+[ext_resource type="PackedScene" uid="uid://u6fmiqq46s6e" path="res://entities/weapons/test_gun.tscn" id="3_x4s3u"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_jv1ba"]
 size = Vector3(38.99829, 1, 37.86322)
@@ -18,8 +19,8 @@ data = PackedVector3Array(-19.4991, 0.5, 18.931599, 19.4991, 0.5, 18.931599, -19
 [sub_resource type="Environment" id="Environment_jv1ba"]
 
 [node name="mp_test" type="Node3D" unique_id=404266692]
-script = ExtResource("1_yp8q7")
-player_scene = ExtResource("2_1byvb")
+script = ExtResource("1_tdpew")
+player_scene = ExtResource("2_wedyb")
 
 [node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=1392220734]
 _spawnable_scenes = PackedStringArray("uid://g3sacv8641pd")
@@ -68,3 +69,21 @@ environment = SubResource("Environment_jv1ba")
 
 [node name="AreaLight3D" type="AreaLight3D" parent="WorldEnvironment" unique_id=1828602841]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.089873, 0)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="WorldEnvironment" unique_id=730698724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2, 7)
+
+[node name="TestGun" parent="." unique_id=650145007 instance=ExtResource("3_x4s3u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4378834, 0.013831332, 1.6776628)
+
+[node name="TestGun2" parent="." unique_id=959979388 instance=ExtResource("3_x4s3u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8496549, 0.013831332, 1.6776628)
+
+[node name="TestGun3" parent="." unique_id=699048024 instance=ExtResource("3_x4s3u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.205823, 0.013831332, 1.6776628)
+
+[node name="TestGun4" parent="." unique_id=299200034 instance=ExtResource("3_x4s3u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4992597, 0.013831332, 1.6776628)
+
+[node name="TestGun5" parent="." unique_id=1763049486 instance=ExtResource("3_x4s3u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7892978, 0.013831332, 1.6776628)
