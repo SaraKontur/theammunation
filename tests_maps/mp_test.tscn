@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://cg73hf0qk212a" path="res://mp_test.gd" id="1_tdpew"]
 [ext_resource type="PackedScene" uid="uid://g3sacv8641pd" path="res://entities/player/player.tscn" id="2_wedyb"]
 [ext_resource type="PackedScene" uid="uid://u6fmiqq46s6e" path="res://entities/weapons/test_gun.tscn" id="3_x4s3u"]
+[ext_resource type="Script" uid="uid://bn74uqcjsaw64" path="res://sale_zone.gd" id="4_wedyb"]
+[ext_resource type="PackedScene" uid="uid://d00dq1ar3lao1" path="res://entities/weapons/m1911.tscn" id="5_x4s3u"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_jv1ba"]
 size = Vector3(38.99829, 1, 37.86322)
@@ -17,6 +19,15 @@ albedo_texture = SubResource("AtlasTexture_1byvb")
 data = PackedVector3Array(-19.4991, 0.5, 18.931599, 19.4991, 0.5, 18.931599, -19.4991, -0.5, 18.931599, 19.4991, 0.5, 18.931599, 19.4991, -0.5, 18.931599, -19.4991, -0.5, 18.931599, 19.4991, 0.5, -18.931599, -19.4991, 0.5, -18.931599, 19.4991, -0.5, -18.931599, -19.4991, 0.5, -18.931599, -19.4991, -0.5, -18.931599, 19.4991, -0.5, -18.931599, 19.4991, 0.5, 18.931599, 19.4991, 0.5, -18.931599, 19.4991, -0.5, 18.931599, 19.4991, 0.5, -18.931599, 19.4991, -0.5, -18.931599, 19.4991, -0.5, 18.931599, -19.4991, 0.5, -18.931599, -19.4991, 0.5, 18.931599, -19.4991, -0.5, -18.931599, -19.4991, 0.5, 18.931599, -19.4991, -0.5, 18.931599, -19.4991, -0.5, -18.931599, 19.4991, 0.5, 18.931599, -19.4991, 0.5, 18.931599, 19.4991, 0.5, -18.931599, -19.4991, 0.5, 18.931599, -19.4991, 0.5, -18.931599, 19.4991, 0.5, -18.931599, -19.4991, -0.5, 18.931599, 19.4991, -0.5, 18.931599, -19.4991, -0.5, -18.931599, 19.4991, -0.5, 18.931599, 19.4991, -0.5, -18.931599, -19.4991, -0.5, -18.931599)
 
 [sub_resource type="Environment" id="Environment_jv1ba"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5ieep"]
+size = Vector3(2, 1, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jv1ba"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ieep"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_jv1ba"]
 
 [node name="mp_test" type="Node3D" unique_id=404266692]
 script = ExtResource("1_tdpew")
@@ -71,7 +82,12 @@ environment = SubResource("Environment_jv1ba")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.089873, 0)
 
 [node name="SpotLight3D" type="SpotLight3D" parent="WorldEnvironment" unique_id=730698724]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2, 7)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.21609211, 2, 13.772862)
+light_energy = 9.964
+light_indirect_energy = 1.578
+light_volumetric_fog_energy = 1.867
+light_size = 0.185
+light_specular = 3.73
 
 [node name="TestGun" parent="." unique_id=650145007 instance=ExtResource("3_x4s3u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4378834, 0.013831332, 1.6776628)
@@ -80,10 +96,40 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4378834, 0.013831332, 1.677
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8496549, 0.013831332, 1.6776628)
 
 [node name="TestGun3" parent="." unique_id=699048024 instance=ExtResource("3_x4s3u")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.205823, 0.013831332, 1.6776628)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1594133, 1.1532203, 10.502511)
 
 [node name="TestGun4" parent="." unique_id=299200034 instance=ExtResource("3_x4s3u")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4992597, 0.013831332, 1.6776628)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5250292, 1.1825632, 10.669999)
+is_loaded = false
 
 [node name="TestGun5" parent="." unique_id=1763049486 instance=ExtResource("3_x4s3u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7892978, 0.013831332, 1.6776628)
+
+[node name="Counter" type="StaticBody3D" parent="." unique_id=1832021284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10.487173)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Counter" unique_id=460973882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4388287, 0)
+mesh = SubResource("BoxMesh_5ieep")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Counter" unique_id=893748550]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 0.8, 0, 0.4388287, 0)
+shape = SubResource("BoxShape3D_jv1ba")
+
+[node name="SellZone" type="Area3D" parent="Counter" unique_id=908926671 node_paths=PackedStringArray("buyer")]
+script = ExtResource("4_wedyb")
+buyer = NodePath("../../TestBuyer")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Counter/SellZone" unique_id=1002197091]
+transform = Transform3D(1.8, 0, 0, 0, 0.5, 0, 0, 0, 0.7, 0, 1.1888288, 0)
+shape = SubResource("BoxShape3D_5ieep")
+
+[node name="TestGun" parent="Counter/SellZone" unique_id=1079553196 instance=ExtResource("5_x4s3u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4915295, 1.0151486, 0.23388481)
+
+[node name="TestBuyer" type="Node3D" parent="." unique_id=795982853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.5360746)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="TestBuyer" unique_id=577211658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_jv1ba")

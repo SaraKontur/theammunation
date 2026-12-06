@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://d00dq1ar3lao1"]
+
+[ext_resource type="Script" uid="uid://dcqi15o5olunt" path="res://pickup_item.gd" id="1_5djyr"]
+[ext_resource type="PackedScene" uid="uid://dmqvxjujnp5q6" path="res://assets/models/weapons/colt_m1911.glb" id="2_hkqst"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jv1ba"]
+size = Vector3(0.1, 0.15, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jv1ba"]
+size = Vector3(0.1, 0.15, 0.3)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_repte"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:rotation")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_5ieep"]
+size = Vector3(0.05, 0.05, 0.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ieep"]
+albedo_color = Color(0.9999998, 0.99495023, 0.31556317, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jv1ba"]
+top_radius = 0.01
+bottom_radius = 0.01
+height = 0.04
+radial_segments = 6
+
+[node name="TestGun" type="RigidBody3D" unique_id=650145007 node_paths=PackedStringArray("skeleton")]
+script = ExtResource("1_5djyr")
+skeleton = NodePath("Sketchfab_Scene/Sketchfab_model/4a3c2c83ebb9457986ef1eef790766e9_fbx/Object_2/RootNode/Object_4/Skeleton3D")
+slide_offset = Vector3(-0.039, 0, 0.05)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=497860764]
+shape = SubResource("BoxShape3D_jv1ba")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=252465814]
+visible = false
+mesh = SubResource("BoxMesh_jv1ba")
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=1841210441]
+replication_config = SubResource("SceneReplicationConfig_repte")
+
+[node name="Slide" type="MeshInstance3D" parent="." unique_id=930886064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.10228858, 0)
+visible = false
+mesh = SubResource("BoxMesh_5ieep")
+
+[node name="Bullet" type="MeshInstance3D" parent="." unique_id=6452471]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.0855434, -0.10033598)
+visible = false
+material_override = SubResource("StandardMaterial3D_5ieep")
+mesh = SubResource("CylinderMesh_jv1ba")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1625867442 instance=ExtResource("2_hkqst")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[editable path="Sketchfab_Scene"]
