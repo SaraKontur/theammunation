@@ -1,0 +1,42 @@
+[gd_scene format=4 uid="uid://cv65vhrc0yntv"]
+
+[ext_resource type="Material" path="res://assets/materials/main_material.tres" id="1_jmcmu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g6e85"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_bjgno"]
+_surfaces = [{
+"aabb": AABB(-0.08678245, 0.0005152169, -0.060182773, 0.1735649, 0.014059355, 0.120365545),
+"format": 34896613377,
+"index_count": 84,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIABQADAAAABQACAAYAAgAHAAYABAAHAAIABgAIAAUABgAHAAgACQAFAAgACQADAAUACQAIAAcAAwAKAAQACQAHAAsAAwAMAAoAAwAJAAwADQAEAAoADQAKAAwABwAEAA4ADgAEAA0ABwAOAAsADAAOAA0ACwAPAAkADAAJAA8ACwAOAA8ADAAPAA4A"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("EiMAAP//AAAAAP//a80AABIj/////wAAAAAAAGvNAAAAAP//kzIAAOzcAAD//wAA7Nz/////AAD/////a80AAP//AABrzQAA//8AAJMyAAAAAAAAkzIAAP////+TMgAAEiMAAAAAAAASI///AAAAAOzc//8AAAAA7NwAAAAAAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_j7xp2"]
+resource_name = "pechenka_Cube_011"
+_surfaces = [{
+"aabb": AABB(-0.08678245, 0.0005152169, -0.060182773, 0.1735649, 0.014059355, 0.120365545),
+"attribute_data": PackedByteArray("nHb4Vsh01lWcdtZVyHT4VqdyGVjTcPhWp3L4VtNwGVhUexlYgHn4VlR7+FaAeRlYdX3WVUl/+FZ1ffhWSX/WVbVzNlrydEBftHMCXsR8A16Ge0Bfhnv4WPJ0+FjEfDZayHT4VtNw1lXIdNZV03D4VnV9+FacdtZVdX3WVZx2+FY9csBRunM1WDdyoFa6fcFWIXw4WD58TFDXc0lQwH3hUady+FaAeRlYp3IZWIB5+FZUe/hWSX8ZWFR7GVhJf/hW"),
+"format": 34896613399,
+"index_count": 84,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAEQATABQAEwAQABUAFQAQABYAEwAVABcAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAIQAjACQAIwAgACUAJQAgACYAIwAlACcAKAApACoAKAArACkALAAtAC4ALAAvAC0A"),
+"material": SubResource("StandardMaterial3D_g6e85"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 48,
+"vertex_data": PackedByteArray("EiMAAP///58AAP//a83/nxIj//////+fAAAAAGvN/58SI///AAD//wAAAACTMv//EiMAAAAA//8AAP//kzL///////+TMv//7NwAAAAA/////wAAkzL//+zc//8AAP//7Nz//////5///wAAa83/n+zcAAD///+f/////2vN/58AAAAAa83/vxIjAAAAAP+/AAAAAJMy/7///wAAkzL/v+zcAAAAAP+/7NwAAP///78SIwAA////v///AABrzf+/AAAAAGvN/78AAP//kzL/vwAA//9rzf+/AAAAAJMy/7/s3AAA//8AgBIj/////wCA7Nz/////AIASIwAA//8AgP////9rzcL/7Nz//wAAxv//////kzLF/wAA//+TMsL/EiP//wAA8P8SI//////G/+zc//////D/AAD//2vNxf8SIwAAAAD//+zc//8AAP//EiP//wAA///s3AAAAAD/////AACTMv///////2vN////////kzL/////AABrzf///3////9/////f////3//////fKX//3yl//98pf//fKWB2v9/gdr/f4Ha/3+B2v9//38AAP9/AAD/fwAA/38AAAIAA4AEAAiAFAApgAIAA4AAAP9/BAAIgAAA/38UACmA/3////9/////f////3////9/////f////3////9///9CgN2/PoDfvx/AQABCgN2/D4D3vz6A378PgPe/H8A/AP///3////9/////f////3//v/9//7//f/+//3//v/9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_bjgno")
+
+[node name="pechenka2" type="Node3D" unique_id=437807764]
+
+[node name="pechenka" type="MeshInstance3D" parent="." unique_id=23812691]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+material_override = ExtResource("1_jmcmu")
+mesh = SubResource("ArrayMesh_j7xp2")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://lsgb0ae2t3q8"
+path="res://.godot/imported/Car2_Engine_Loop.ogg-6f18d1bb6c7be6c2a03869271ea4dcab.oggvorbisstr"
+
+[deps]
+
+source_file="res://test/PSX_Style_Cars_by_GGBot_(August2023)/Sound effects/Car2_Engine_Loop.ogg"
+dest_files=["res://.godot/imported/Car2_Engine_Loop.ogg-6f18d1bb6c7be6c2a03869271ea4dcab.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

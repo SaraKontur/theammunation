@@ -1,0 +1,44 @@
+[gd_scene format=4 uid="uid://3xguj5dlqplg"]
+
+[ext_resource type="Material" uid="uid://delwn8dyaq8xb" path="res://assets/materials/main_material.tres" id="1_j62bl"]
+[ext_resource type="PackedScene" uid="uid://sq3o3inlyb5y" path="res://assets/scenes/dishes/mug.tscn" id="2_i0qlm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0jkan"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_77uxf"]
+_surfaces = [{
+"aabb": AABB(-0.06566198, 0.11948123, -0.06566191, 0.13132396, 1e-05, 0.13132396),
+"format": 34896613377,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAQADAAQAAwAAAAUABQAAAAYAAwAFAAcA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("/38AAP//AAD//wAA/38AAIHaAACB2gAA/38AAAAAAACB2gAAfSUAAAAAAAD/fwAAfSUAAIHaAAB9JQAAfSUAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_pvawu"]
+resource_name = "chay_Cube_023"
+_surfaces = [{
+"aabb": AABB(-0.06566198, 0.11948123, -0.06566191, 0.13132396, 1e-05, 0.13132396),
+"attribute_data": PackedByteArray("MwNQLhQV6SabCukmfBzKOHwcUC6bCjFAMwPKOBQVMUA="),
+"format": 34896613399,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAQADAAQAAwAAAAUABQAAAAYAAwAFAAcA"),
+"material": SubResource("StandardMaterial3D_0jkan"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("/38AAP//NjP//wAA/382M4HaAACB2jYz/38AAAAANjOB2gAAfSU2MwAAAAD/fzYzfSUAAIHaNjN9JQAAfSU2M2PbyTZj28k2Y9vJNmPbyTZj28k2Y9vJNmPbyTZj28k2")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_77uxf")
+
+[node name="chay2" type="Node3D" unique_id=356808983]
+
+[node name="chay" type="MeshInstance3D" parent="." unique_id=214564225]
+material_override = ExtResource("1_j62bl")
+mesh = SubResource("ArrayMesh_pvawu")
+
+[node name="kruzhka2" parent="." unique_id=146197935 instance=ExtResource("2_i0qlm")]

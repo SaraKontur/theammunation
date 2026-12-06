@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://3d0c027nqrod"
+path="res://.godot/imported/Car_Door_Close.ogg-fa15582eb9ff0a669b44827690acf235.oggvorbisstr"
+
+[deps]
+
+source_file="res://test/PSX_Style_Cars_by_GGBot_(August2023)/Sound effects/Car_Door_Close.ogg"
+dest_files=["res://.godot/imported/Car_Door_Close.ogg-fa15582eb9ff0a669b44827690acf235.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

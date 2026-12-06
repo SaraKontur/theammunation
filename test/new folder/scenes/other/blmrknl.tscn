@@ -1,0 +1,41 @@
+[gd_scene format=4 uid="uid://bvfviulds1qax"]
+
+[ext_resource type="Material" uid="uid://delwn8dyaq8xb" path="res://test/new folder/materials/main_material.tres" id="1_4javf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lose0"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_yuf58"]
+_surfaces = [{
+"aabb": AABB(-0.09757537, -0.012857223, -0.09757537, 0.19515073, 0.025714446, 0.19515073),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_looqk"]
+resource_name = "blmtknl_Cube_051"
+_surfaces = [{
+"aabb": AABB(-0.09757537, -0.012857223, -0.09757537, 0.19515073, 0.025714446, 0.19515073),
+"attribute_data": PackedByteArray("ZGBRUVJlq1BkYKtQUmVRUWRgUVFSZatQZGCrUFJlUVFSZVFRZGCrUFJlq1BkYFFRUmVRUWRgq1BSZatQZGBRUelvIlAbYPBfG2AiUOlv8F8bYCJQ6W/wX+lvIlAbYPBf"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_lose0"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAAAAAAAAAAAAP////8AAAAAAAD//wAAAAD//wAAAAAAAP//AAAAAP+//////////7//////AAD/v///AAD///+///8AAP//AIAAAP////8AgP///////wCAAAAAAP//AIAAAAAAAAD/////AAD///////8AAAAA//8AAAAA//////////8AAAAAAAD/////AAAAAP//AAAAAP///////wAA/z//f/8//3//P/9//z//f////3////9/////f////3//fwAA/38AAP9/AAD/fwAA/3////9/////f////3////9//z//f/8//3//P/9//z//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_yuf58")
+
+[node name="blmtknl2" type="Node3D" unique_id=224114670]
+
+[node name="blmtknl" type="MeshInstance3D" parent="." unique_id=1993638811]
+material_override = ExtResource("1_4javf")
+mesh = SubResource("ArrayMesh_looqk")

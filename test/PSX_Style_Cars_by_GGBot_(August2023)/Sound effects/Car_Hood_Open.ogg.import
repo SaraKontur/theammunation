@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://gsp2bgslnqaj"
+path="res://.godot/imported/Car_Hood_Open.ogg-4ffb6e1eabe86e456d6d0e921c0c4778.oggvorbisstr"
+
+[deps]
+
+source_file="res://test/PSX_Style_Cars_by_GGBot_(August2023)/Sound effects/Car_Hood_Open.ogg"
+dest_files=["res://.godot/imported/Car_Hood_Open.ogg-4ffb6e1eabe86e456d6d0e921c0c4778.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

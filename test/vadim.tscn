@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://dgyd1b5byjm5f"]
+
+[ext_resource type="Script" uid="uid://sxn7pkych8fx" path="res://test/movement.gd" id="1_r3jl2"]
+[ext_resource type="Script" uid="uid://4lnytknr8o50" path="res://test/wiggle_when_move.gd" id="2_wjk2a"]
+[ext_resource type="PackedScene" uid="uid://cchcouj55pjrv" path="res://test/arms/psx_first_person_arms.glb" id="3_r3jl2"]
+[ext_resource type="PackedScene" uid="uid://c0ict48xng3vd" path="res://test/glb's/PSX_Guns_FBX/AK 47.fbx" id="4_qos13"]
+[ext_resource type="Texture2D" uid="uid://gvows4dllgce" path="res://test/glb's/PSX_Guns_FBX/Textures/AK 47.png" id="5_5dl0l"]
+[ext_resource type="Texture2D" uid="uid://di0imx7gxry4v" path="res://test/sprite_shot_ak.png" id="6_ol5j0"]
+[ext_resource type="AudioStream" uid="uid://bm6ww4gl57x46" path="res://test/wav's/shot_single_ak.wav" id="7_m3drg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jv1ba"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8uh7m"]
+albedo_color = Color(0.972549, 0.74509805, 0.6117647, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g14j6"]
+shading_mode = 0
+albedo_color = Color(1, 0.7137255, 0.25882354, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_jv1ba"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ehkex"]
+albedo_texture = ExtResource("5_5dl0l")
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=335035832]
+script = ExtResource("1_r3jl2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=783196642]
+shape = SubResource("CapsuleShape3D_jv1ba")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1436881005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86449325, 0)
+
+[node name="Hands" type="Node3D" parent="Camera3D" unique_id=1389707263]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 0, -3.471075, 0)
+visible = false
+script = ExtResource("2_wjk2a")
+aim_offset = Vector3(0.29, 0.135, -0.055)
+aim_rotation = Vector3(-3.875, 0.77, -5.22)
+
+[node name="Sketchfab_Scene" parent="Camera3D/Hands" unique_id=107790874 instance=ExtResource("3_r3jl2")]
+
+[node name="Skeleton3D" parent="Camera3D/Hands/Sketchfab_Scene/Sketchfab_model/arms_rig_fbx/Object_2/RootNode/ArmsRig/Object_6" parent_id_path=PackedInt32Array(107790874, 1948354836) index="0" unique_id=994337787]
+bones/2/rotation = Quaternion(-0.6771994, 0.20400535, 0.20417178, 0.6768284)
+bones/3/rotation = Quaternion(0.14560091, -0.48732993, 0.77661955, 0.3717152)
+bones/3/scale = Vector3(0.815, 1, 1)
+bones/4/position = Vector3(-0.08, 0.322, 0)
+bones/4/rotation = Quaternion(0.77868235, 0.1321288, -0.11484333, 0.60250056)
+bones/5/rotation = Quaternion(-0.3546578, 0.24576801, 0.0051929248, 0.9021026)
+bones/6/position = Vector3(0.0051893517, 0.038543444, 0.026435565)
+bones/6/rotation = Quaternion(-0.031584684, -0.7720097, -0.058316287, 0.6321413)
+bones/7/rotation = Quaternion(0.18252921, 0.045718785, 0.013374154, 0.9820458)
+bones/8/position = Vector3(-0.005, 0.049, 0)
+bones/8/rotation = Quaternion(-0.3981077, -0.0913158, 0.05576753, 0.9110772)
+bones/8/scale = Vector3(0.91, 1, 0.75)
+bones/9/position = Vector3(-0.005, 0.024, 0)
+bones/9/rotation = Quaternion(-0.3888839, -0.004741074, 0.0027742418, 0.92127043)
+bones/9/scale = Vector3(-0.205, 0.41, 0.945)
+bones/11/position = Vector3(0.0064975843, -0.001749007, 0.0040312)
+bones/11/rotation = Quaternion(-0.13234302, -0.32770205, -0.4110483, 0.840319)
+bones/12/position = Vector3(-0.02, 0.055, 0)
+bones/12/rotation = Quaternion(0.015525864, -0.00033933826, 0.022715978, 0.9996214)
+bones/12/scale = Vector3(1.015, 1, 1)
+bones/13/position = Vector3(0, 0, 0)
+bones/13/rotation = Quaternion(-0.20142832, -0.11571191, -0.0025870542, 0.97264117)
+bones/15/rotation = Quaternion(-0.052620456, -0.73029715, -0.054594487, 0.6789084)
+bones/16/rotation = Quaternion(0.1583135, 0.012791913, 0.028674735, 0.98688954)
+bones/17/position = Vector3(0.025, 0.055, 0)
+bones/17/rotation = Quaternion(-0.021372119, 0.12693223, 0.25726017, 0.957731)
+bones/18/position = Vector3(0.04, 0.03, 0)
+bones/18/rotation = Quaternion(0.3563835, 0.042665068, -0.25784582, 0.89704305)
+bones/18/scale = Vector3(1, 1, 1.01)
+bones/20/rotation = Quaternion(0.003379993, 0.6954603, -0.08253685, 0.7138006)
+bones/21/rotation = Quaternion(-0.021179354, 0.58664876, -0.8093634, -0.01804531)
+bones/22/rotation = Quaternion(0.704216, -0.0004721951, 0.0065094037, 0.7099559)
+bones/23/rotation = Quaternion(0.7341176, 0.0296282, -0.025593352, 0.67789274)
+bones/25/rotation = Quaternion(-0.1290961, -0.66190004, 0.042750537, 0.7371533)
+bones/26/rotation = Quaternion(0.80449915, -0.007171442, 0.013305776, 0.5937615)
+bones/27/rotation = Quaternion(0.72640926, 0.034148186, -0.0075298166, 0.6863722)
+bones/28/rotation = Quaternion(0.6846561, -0.018174242, 0.016978394, 0.72844183)
+bones/30/position = Vector3(-0.002, 0.114, 0.068)
+bones/31/rotation = Quaternion(-0.07561511, 0.74666226, -0.2799055, 0.5986909)
+bones/32/rotation = Quaternion(0.2196928, 0.002733469, -0.0054172203, 0.9755503)
+bones/32/scale = Vector3(1.03, 1, 1)
+bones/33/rotation = Quaternion(-0.057798635, -0.010611219, -0.03225602, 0.99775064)
+bones/35/rotation = Quaternion(0.1801611, -0.046207976, -0.022350788, 0.98229694)
+bones/36/rotation = Quaternion(-0.016746117, 0.020631459, -0.007952866, 0.99961525)
+bones/37/rotation = Quaternion(-0.0020921973, 0.0032981979, -0.004392734, 0.9999827)
+bones/39/position = Vector3(-0.003, -0.003, 0.021)
+bones/39/rotation = Quaternion(0.012233071, 0.41402322, 0.30925262, 0.8560362)
+bones/41/rotation = Quaternion(0.09226219, 0.11139585, -0.03141506, 0.9889853)
+bones/43/rotation = Quaternion(-0.032966487, 0.730129, 0.071263626, 0.678783)
+bones/44/rotation = Quaternion(0.1592449, -0.011448693, -0.012672285, 0.98709136)
+bones/45/rotation = Quaternion(0.0091846585, -0.010510935, -0.0046377666, 0.9998919)
+bones/46/rotation = Quaternion(0.0041798875, -0.004529756, -0.001219045, 0.9999803)
+bones/48/rotation = Quaternion(0.0033822153, -0.69546026, 0.08253463, 0.71380085)
+bones/49/rotation = Quaternion(0.0022129107, 0.98712975, -0.15748283, 0.027736535)
+bones/50/rotation = Quaternion(-0.004058703, 0.00493674, -0.004268959, 0.99997044)
+bones/51/rotation = Quaternion(0.039756775, -0.039047528, -0.0028530788, 0.9984421)
+bones/53/rotation = Quaternion(-0.12909605, 0.66190004, -0.042750504, 0.7371533)
+bones/54/rotation = Quaternion(0.14901383, 0.014479394, -0.004337622, 0.9887196)
+bones/55/rotation = Quaternion(0.028310344, -0.0294708, -0.018822037, 0.99898744)
+bones/56/rotation = Quaternion(-0.030961156, 0.024856668, 0.0008455955, 0.9992112)
+bones/60/position = Vector3(-0.24738663, -0.23787816, 1.5739121)
+bones/60/rotation = Quaternion(-0.028458118, 0.107678846, 0.99334496, -0.029346835)
+bones/62/position = Vector3(-0.30957565, 0.020980656, 1.4495264)
+bones/64/position = Vector3(0.6604738, 0.050747856, 1.3061)
+bones/64/rotation = Quaternion(-0.33564124, -0.59923655, 0.65957296, -0.30532628)
+bones/66/position = Vector3(0.46390694, 0.26763627, 1.429291)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Camera3D/Hands" unique_id=1984750329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, -0.25, -0.5)
+size = Vector3(0.15, 0.15, 0.6)
+material = SubResource("StandardMaterial3D_8uh7m")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Camera3D/Hands" unique_id=1550620864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48188514, -0.2982788, -1.3984934)
+light_color = Color(0.98039216, 0.58431375, 0.27450982, 1)
+light_energy = 4.327
+omni_range = 5.833
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Camera3D/Hands/OmniLight3D" unique_id=1169180200]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_g14j6")
+mesh = SubResource("SphereMesh_jv1ba")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Camera3D/Hands" unique_id=1788611995]
+stream = ExtResource("7_m3drg")
+volume_db = -50.805
+
+[node name="AK 47" parent="Camera3D/Hands" unique_id=686242748 instance=ExtResource("4_qos13")]
+transform = Transform3D(-0.99536395, 0.089137316, 0.036123917, 0.093479976, 0.98495495, 0.14534533, -0.02262491, 0.14804837, -0.9887216, -0.33947507, 2.7174914, 0.7424984)
+
+[node name="AK 47" parent="Camera3D/Hands/AK 47" index="0" unique_id=628049727]
+transform = Transform3D(-36.40656, 3.6359944, 2.947985, 1.9617639, -9.137148, 35.496647, 4.2500076, 35.364395, 8.86822, -0.10911685, 0.2934056, -0.071925044)
+material_override = SubResource("StandardMaterial3D_ehkex")
+
+[node name="Sprite3D" type="Sprite3D" parent="Camera3D/Hands/AK 47/AK 47" index="0" unique_id=368053428]
+transform = Transform3D(0.0003732058, 3.799999e-05, 0.015565519, -0.0011631765, 0.00015674061, 0.0049197576, -0.000103364495, -0.001626621, 0.000837698, 0.0012511523, -0.024085294, 0.0013266755)
+texture = ExtResource("6_ol5j0")
+
+[node name="Sprite3D2" type="Sprite3D" parent="Camera3D/Hands/AK 47/AK 47" index="1" unique_id=1600327974]
+transform = Transform3D(3.2502576e-06, 0.0019773, 0.00025898198, -0.001429538, 1.8898718e-05, 0.005339564, -4.2720138e-05, -0.00048198414, 0.0012718197, -9.1898255e-05, -0.025625829, 0.0011975318)
+texture = ExtResource("6_ol5j0")
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=2126445646]
+target_position = Vector3(0, 0, -50)
+
+[editable path="Camera3D/Hands/Sketchfab_Scene"]
+[editable path="Camera3D/Hands/AK 47"]

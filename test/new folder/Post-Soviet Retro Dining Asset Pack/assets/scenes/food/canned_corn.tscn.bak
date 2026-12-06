@@ -1,0 +1,44 @@
+[gd_scene format=4 uid="uid://bxw2padu1oqt3"]
+
+[ext_resource type="Material" uid="uid://delwn8dyaq8xb" path="res://assets/materials/main_material.tres" id="1_u43jg"]
+[ext_resource type="PackedScene" uid="uid://6ok2g8ni6p6i" path="res://assets/scenes/food/conservi.tscn" id="2_13rpb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5lvoj"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_1ugx5"]
+_surfaces = [{
+"aabb": AABB(-0.0828133, 0.18358317, -0.08281321, 0.1656266, 1e-05, 0.16562662),
+"format": 34896613377,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAQADAAQAAwAAAAUABQAAAAYAAwAFAAcA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("/38AAP//AAD//wAA/38AAIHaAACB2gAA/38AAAAAAACB2gAAfSUAAAAAAAD/fwAAfSUAAIHaAAB9JQAAfSUAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8rb15"]
+resource_name = "conservi_kukuruza_Cube_049"
+_surfaces = [{
+"aabb": AABB(-0.0828133, 0.18358317, -0.08281321, 0.1656266, 1e-05, 0.16562662),
+"attribute_data": PackedByteArray("LsCHWnTFWFhdwlhYo8eeXaPHh1pdws1fLsCeXXTFzV8="),
+"format": 34896613399,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAQADAAQAAwAAAAUABQAAAAYAAwAFAAcA"),
+"material": SubResource("StandardMaterial3D_5lvoj"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("/38AAP//NjP//wAA/382M4HaAACB2jYz/38AAAAANjOB2gAAfSU2MwAAAAD/fzYzfSUAAIHaNjN9JQAAfSU2M2PbyTZj28k2Y9vJNmPbyTZj28g2Y9vJNmPbyDZj28k2")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_1ugx5")
+
+[node name="conservi_kukuruza2" type="Node3D" unique_id=346213752]
+
+[node name="conservi_kukuruza" type="MeshInstance3D" parent="." unique_id=1462800483]
+material_override = ExtResource("1_u43jg")
+mesh = SubResource("ArrayMesh_8rb15")
+
+[node name="conservi2" parent="." unique_id=50096939 instance=ExtResource("2_13rpb")]

@@ -1,0 +1,453 @@
+[gd_scene format=3 uid="uid://cp3cl17pjm880"]
+
+[ext_resource type="PackedScene" uid="uid://d0fadh54gbgf3" path="res://assets/scenes/room/ceiling.tscn" id="1_lquwl"]
+[ext_resource type="PackedScene" uid="uid://cbtfu3rw10yko" path="res://assets/scenes/room/window.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://1qo0rud7sf77" path="res://assets/scenes/room/floor.tscn" id="2_7mycd"]
+[ext_resource type="PackedScene" uid="uid://dup0fbjc2kd51" path="res://assets/scenes/room/walls.tscn" id="4_5vw27"]
+[ext_resource type="PackedScene" uid="uid://stfu5sala25p" path="res://assets/meshes/room/box.glb" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://bepq2fpb6yk2o" path="res://assets/scenes/furniture/batareya.tscn" id="6_4c57u"]
+[ext_resource type="PackedScene" uid="uid://cwtisls2hp58i" path="res://assets/scenes/furniture/tablecloth.tscn" id="7_efxa6"]
+[ext_resource type="PackedScene" uid="uid://dfoa62elvwil1" path="res://assets/scenes/furniture/table_extended.tscn" id="8_dg77c"]
+[ext_resource type="PackedScene" uid="uid://2mqak2c2arqp" path="res://assets/scenes/furniture/chair.tscn" id="9_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://c2h2g66o34xr0" path="res://assets/scenes/furniture/curtains.tscn" id="10_w48qg"]
+[ext_resource type="PackedScene" uid="uid://c5wchsjaux4ic" path="res://assets/scenes/furniture/table_folded.tscn" id="11_efxa6"]
+[ext_resource type="PackedScene" uid="uid://bxwxmey6w3i0h" path="res://assets/scenes/furniture/closet.tscn" id="12_dg77c"]
+[ext_resource type="PackedScene" uid="uid://bvfviulds1qax" path="res://assets/scenes/other/blmrknl.tscn" id="13_2cqfq"]
+[ext_resource type="PackedScene" uid="uid://b7887brpona8l" path="res://assets/scenes/other/sigs.tscn" id="14_yaehf"]
+[ext_resource type="PackedScene" uid="uid://dsvj0f4qhh2r4" path="res://assets/scenes/other/sig.tscn" id="15_074og"]
+[ext_resource type="PackedScene" uid="uid://jkk7yb0f0c4j" path="res://assets/scenes/food/coffee.tscn" id="16_cegan"]
+[ext_resource type="PackedScene" uid="uid://bewwcjcgtirgy" path="res://assets/scenes/food/cocoa.tscn" id="17_074og"]
+[ext_resource type="PackedScene" uid="uid://6ok2g8ni6p6i" path="res://assets/scenes/food/canned_food.tscn" id="18_cegan"]
+[ext_resource type="PackedScene" uid="uid://be6yxh5wdytqh" path="res://assets/scenes/food/soda_drink.tscn" id="19_qsp4k"]
+[ext_resource type="PackedScene" uid="uid://48ui41dxobay" path="res://assets/scenes/food/champagne.tscn" id="20_kq58d"]
+[ext_resource type="PackedScene" uid="uid://ce7qc1x6yut3d" path="res://assets/scenes/food/short_canned_food.tscn" id="21_seu75"]
+[ext_resource type="PackedScene" uid="uid://c67g47mk7pa55" path="res://assets/scenes/food/sprats_closed.tscn" id="22_htxhm"]
+[ext_resource type="PackedScene" uid="uid://vl0vagce6sno" path="res://assets/scenes/food/baking_soda.tscn" id="23_jq2sk"]
+[ext_resource type="PackedScene" uid="uid://b3sgw1ghflw2o" path="res://assets/scenes/food/salt.tscn" id="24_4k2k6"]
+[ext_resource type="PackedScene" uid="uid://g2nk1mxlw4at" path="res://assets/scenes/food/white_bread_loaf.tscn" id="25_0rl1p"]
+[ext_resource type="PackedScene" uid="uid://8doxyyiwrof3" path="res://assets/scenes/food/canned_peas.tscn" id="26_ok6jj"]
+[ext_resource type="PackedScene" uid="uid://bxw2padu1oqt3" path="res://assets/scenes/food/canned_corn.tscn" id="27_facbu"]
+[ext_resource type="PackedScene" uid="uid://b4qkmgb47ekpx" path="res://assets/scenes/food/canned_stew.tscn" id="28_b1qrp"]
+[ext_resource type="PackedScene" uid="uid://hbb5whiddpk4" path="res://assets/scenes/food/bread.tscn" id="29_come4"]
+[ext_resource type="PackedScene" uid="uid://cpi7a7jp4ebdv" path="res://assets/scenes/dishes/pot.tscn" id="30_seu75"]
+[ext_resource type="PackedScene" uid="uid://dmlmsabgctobg" path="res://assets/scenes/dishes/bread_box.tscn" id="31_htxhm"]
+[ext_resource type="PackedScene" uid="uid://dkasone51nvq3" path="res://assets/scenes/dishes/teapot.tscn" id="32_htxhm"]
+[ext_resource type="PackedScene" uid="uid://o1udp61fejqh" path="res://assets/scenes/dishes/sakharnitsa.tscn" id="33_4lmeg"]
+[ext_resource type="PackedScene" uid="uid://4ipvuu3x22yf" path="res://assets/scenes/dishes/glass.tscn" id="33_jq2sk"]
+[ext_resource type="PackedScene" uid="uid://d02dxbx1r6mlg" path="res://assets/scenes/dishes/samovar.tscn" id="34_4k2k6"]
+[ext_resource type="PackedScene" uid="uid://xbjhxpakqsyk" path="res://assets/scenes/dishes/metal_box_oats.tscn" id="36_0cp0l"]
+[ext_resource type="PackedScene" uid="uid://7atwvl4lr7dq" path="res://assets/scenes/dishes/metal_box_groats.tscn" id="37_d2t1y"]
+[ext_resource type="PackedScene" uid="uid://bbet47ubyqqfu" path="res://assets/scenes/dishes/metal_box_semolina.tscn" id="38_gngh3"]
+[ext_resource type="PackedScene" uid="uid://76kecp8k4h5n" path="res://assets/scenes/dishes/metal_box_flour.tscn" id="39_0n3wm"]
+[ext_resource type="PackedScene" uid="uid://bjh5130w6c4fc" path="res://assets/scenes/dishes/metal_box_rice.tscn" id="40_qnost"]
+[ext_resource type="PackedScene" uid="uid://s32t6nbs1iug" path="res://assets/scenes/dishes/metal_box_sugar.tscn" id="41_wnkbs"]
+[ext_resource type="PackedScene" uid="uid://4gcqpfnxyrwk" path="res://assets/scenes/dishes/fork.tscn" id="42_d2t1y"]
+[ext_resource type="PackedScene" uid="uid://xhqj7hbjlne5" path="res://assets/scenes/dishes/plate2.tscn" id="43_gngh3"]
+[ext_resource type="PackedScene" uid="uid://d1e668fjyo4a8" path="res://assets/scenes/food/bread.001.tscn" id="44_6iyjs"]
+[ext_resource type="PackedScene" uid="uid://bvd78wms38v1i" path="res://assets/scenes/food/condensed_milk.tscn" id="44_gngh3"]
+[ext_resource type="PackedScene" uid="uid://casur4cr3quug" path="res://assets/scenes/food/sausage.001.tscn" id="45_4w656"]
+[ext_resource type="PackedScene" uid="uid://m4g2we234ewf" path="res://assets/scenes/food/plate_fill2_olivier_salad.tscn" id="45_hrvbo"]
+[ext_resource type="PackedScene" uid="uid://bbjevglmdd4yn" path="res://assets/scenes/food/vatrushka.tscn" id="45_rqtf5"]
+[ext_resource type="PackedScene" uid="uid://ct624mislproy" path="res://assets/scenes/food/salad_bowl_herring_under_fur_coat.tscn" id="46_uypp3"]
+[ext_resource type="PackedScene" uid="uid://yfl24iim4nve" path="res://assets/scenes/food/plate_fill1_mashed_potatoes.tscn" id="47_blkrb"]
+[ext_resource type="PackedScene" uid="uid://yydcqxnqxet" path="res://assets/scenes/dishes/plate1.tscn" id="48_abqjc"]
+[ext_resource type="PackedScene" uid="uid://d0v4lxs78l810" path="res://assets/scenes/food/cutlet.001.tscn" id="49_6iyjs"]
+[ext_resource type="PackedScene" uid="uid://is3jpbpj3r2f" path="res://assets/scenes/food/cutlet.tscn" id="50_4w656"]
+[ext_resource type="PackedScene" uid="uid://bwjl0lrqpxpi0" path="res://assets/scenes/food/shproty_orkrytye.tscn" id="51_uypp3"]
+[ext_resource type="PackedScene" uid="uid://pd8nat1djtbs" path="res://assets/scenes/dishes/spoon.tscn" id="53_4w656"]
+[ext_resource type="PackedScene" uid="uid://c242wcfw5umqu" path="res://assets/scenes/food/cheese.001.tscn" id="54_e71vb"]
+[ext_resource type="PackedScene" uid="uid://b5y66h8lfd4nb" path="res://assets/scenes/dishes/saucepan.001.tscn" id="56_vke2r"]
+[ext_resource type="PackedScene" uid="uid://dmdn66uf8tk4x" path="res://assets/scenes/dishes/saucepan.tscn" id="57_uit24"]
+[ext_resource type="PackedScene" uid="uid://umnf3wcf6sbv" path="res://assets/scenes/dishes/ladle.tscn" id="58_ruth0"]
+[ext_resource type="PackedScene" uid="uid://hveosovlkjj6" path="res://assets/scenes/dishes/bread_box.001.tscn" id="59_uit24"]
+[ext_resource type="PackedScene" uid="uid://3xguj5dlqplg" path="res://assets/scenes/food/tea.tscn" id="60_pjyto"]
+[ext_resource type="PackedScene" uid="uid://iswywmsk5gcs" path="res://assets/scenes/dishes/basin.tscn" id="61_sm6fg"]
+[ext_resource type="PackedScene" uid="uid://bqj1wmle8vvho" path="res://assets/scenes/food/candy.tscn" id="62_b17eg"]
+[ext_resource type="PackedScene" uid="uid://cv65vhrc0yntv" path="res://assets/scenes/food/cookie.tscn" id="63_uatky"]
+[ext_resource type="PackedScene" uid="uid://dunfpxsq1q7c0" path="res://assets/scenes/food/pirozhok1.tscn" id="64_rqtf5"]
+[ext_resource type="PackedScene" uid="uid://c630t6v2xsipm" path="res://assets/scenes/food/pirozhok2.tscn" id="65_1vm84"]
+[ext_resource type="PackedScene" uid="uid://bebcndthgbogt" path="res://assets/scenes/food/pirozhok3.tscn" id="66_wu3dr"]
+[ext_resource type="PackedScene" uid="uid://b2k72rw1pc1o0" path="res://assets/scenes/room/light.tscn" id="68_1vm84"]
+
+[node name="Node3D" type="Node3D" unique_id=732471218]
+
+[node name="ceiling2" parent="." unique_id=465530655 instance=ExtResource("1_lquwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8072995, 0, -2.0056205)
+
+[node name="window2" parent="." unique_id=342449396 instance=ExtResource("2_1bvp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6107173, 0, -2.149661)
+
+[node name="floor2" parent="." unique_id=1128880913 instance=ExtResource("2_7mycd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8072995, 0, -2.0056205)
+
+[node name="walls2" parent="." unique_id=717686472 instance=ExtResource("4_5vw27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7984141, 0, -2.0140915)
+
+[node name="box2" parent="." unique_id=1265975688 instance=ExtResource("5_lquwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77959937, 0.008097768, -1.9513223)
+
+[node name="radiator2" parent="." unique_id=260845054 instance=ExtResource("6_4c57u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8254052, 0.065179706, -2.019095)
+
+[node name="tablecloth2" parent="." unique_id=544543548 instance=ExtResource("7_efxa6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.977164, 0, -1.1883497)
+
+[node name="table_extended2" parent="." unique_id=1363098196 instance=ExtResource("8_dg77c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.977164, 0, -1.1883497)
+
+[node name="chair2" parent="." unique_id=1513470784 instance=ExtResource("9_ycdy4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.027494252, 0, -0.30691522)
+
+[node name="chair5" parent="." unique_id=776667223 instance=ExtResource("9_ycdy4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.9992787, 0, -0.30691528)
+
+[node name="chair4" parent="." unique_id=546459140 instance=ExtResource("9_ycdy4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.9992784, 0, -1.9940948)
+
+[node name="chair3" parent="." unique_id=1744543437 instance=ExtResource("9_ycdy4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.027494252, 0, -1.9940948)
+
+[node name="chair6" parent="." unique_id=765297943 instance=ExtResource("9_ycdy4")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.9549025, 0, -2.9304552)
+
+[node name="chair7" parent="." unique_id=842732064 instance=ExtResource("9_ycdy4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9443386, 0, 0.40258163)
+
+[node name="curtains2" parent="." unique_id=1932319570 instance=ExtResource("10_w48qg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9388907, -0.051810503, -2.0251303)
+
+[node name="table_folded2" parent="." unique_id=1940479640 instance=ExtResource("11_efxa6")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.9960542, 0.006102413, -0.07320416)
+
+[node name="closet2" parent="." unique_id=492306986 instance=ExtResource("12_dg77c")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.8917994, 1.3102424, -2.3013866)
+
+[node name="blmtknl2" parent="." unique_id=224114670 instance=ExtResource("13_2cqfq")]
+transform = Transform3D(0.25881898, 0, -0.9659258, 0, 1, 0, 0.9659258, 0, 0.25881898, -1.054974, 1.4597323, -4.2499695)
+
+[node name="sigs2" parent="." unique_id=734485498 instance=ExtResource("14_yaehf")]
+transform = Transform3D(0.25881898, 0, -0.9659258, 0, 1, 0, 0.9659258, 0, 0.25881898, -1.054974, 1.4597323, -4.2499695)
+
+[node name="sig2" parent="." unique_id=447357184 instance=ExtResource("15_074og")]
+transform = Transform3D(0.25881907, 0, 0.9659258, 0, 1, 0, -0.9659258, 0, 0.25881907, -0.73250973, 1.7457045, -4.2809153)
+
+[node name="coffee2" parent="." unique_id=207104821 instance=ExtResource("16_cegan")]
+transform = Transform3D(-0.96592593, 0, 0.25881916, 0, 1, 0, -0.25881916, 0, -0.96592593, -0.7264426, 1.4409156, -4.2964435)
+
+[node name="cocoa2" parent="." unique_id=718383171 instance=ExtResource("17_074og")]
+transform = Transform3D(0.20705526, 0, -0.77274066, 0, 0.8, 0, 0.77274066, 0, 0.20705526, 2.841134, 1.2011904, -2.8764827)
+
+[node name="canned_food2" parent="." unique_id=50096939 instance=ExtResource("18_cegan")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8526518, 1.2148899, -2.6519523)
+
+[node name="soda_drink2" parent="." unique_id=211253474 instance=ExtResource("19_qsp4k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8746298, 1.105778, -0.9605664)
+
+[node name="champagne2" parent="." unique_id=1838888863 instance=ExtResource("20_kq58d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75623125, 1.1162099, -1.0719434)
+
+[node name="short_canned_food2" parent="." unique_id=514754546 instance=ExtResource("21_seu75")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0010366, 1.2114878, -2.441911)
+
+[node name="short_canned_food3" parent="." unique_id=792264658 instance=ExtResource("21_seu75")]
+transform = Transform3D(0.6220931, 0, -0.7829433, 0, 1, 0, 0.7829433, 0, 0.6220931, 3.0262408, 1.3080391, -2.4341457)
+
+[node name="sprats_closed2" parent="." unique_id=954318267 instance=ExtResource("22_htxhm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7763715, 1.2092739, -2.4441607)
+
+[node name="baking_soda2" parent="." unique_id=903899856 instance=ExtResource("23_jq2sk")]
+transform = Transform3D(0.014874309, 0, 0.9998894, 0, 1, 0, -0.9998894, 0, 0.014874309, 2.7182527, 1.2156726, -2.110216)
+
+[node name="baking_soda3" parent="." unique_id=1116756861 instance=ExtResource("23_jq2sk")]
+transform = Transform3D(0.014874309, 0, 0.9998894, 0, 1, 0, -0.9998894, 0, 0.014874309, 2.8292205, 1.2156726, -2.172101)
+
+[node name="salt2" parent="." unique_id=1449846618 instance=ExtResource("24_4k2k6")]
+transform = Transform3D(0.25881907, 0, 0.9659258, 0, 1, 0, -0.9659258, 0, 0.25881907, 2.634553, 1.2336695, -1.6953686)
+
+[node name="salt3" parent="." unique_id=399652636 instance=ExtResource("24_4k2k6")]
+transform = Transform3D(0.032364666, 0, 0.99947613, 0, 1, 0, -0.99947613, 0, 0.032364666, 2.7893524, 1.2336695, -1.6953686)
+
+[node name="white_bread_loaf2" parent="." unique_id=841267913 instance=ExtResource("25_0rl1p")]
+transform = Transform3D(0.8280178, 0, -0.5607018, 0, 1, 0, 0.5607018, 0, 0.8280178, 3.0112329, 2.3184526, -2.0991387)
+
+[node name="canned_peas2" parent="." unique_id=1810903683 instance=ExtResource("26_ok6jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5575775, 1.1202452, -0.968407)
+visible = false
+
+[node name="canned_corn2" parent="." unique_id=346213752 instance=ExtResource("27_facbu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.73178256, 1.1193393, -0.87715757)
+visible = false
+
+[node name="canned_stew2" parent="." unique_id=108047232 instance=ExtResource("28_b1qrp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55746543, 1.1198754, -0.75864017)
+visible = false
+
+[node name="bread2" parent="." unique_id=1979792795 instance=ExtResource("29_come4")]
+transform = Transform3D(0.508368, 0, 0.86113995, 0, 1, 0, -0.86113995, 0, 0.508368, 3.0017595, 2.331574, -1.868462)
+
+[node name="pot2" parent="." unique_id=1253819775 instance=ExtResource("30_seu75")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0342026, 1.5751466, -2.9503684)
+
+[node name="pot3" parent="." unique_id=1362039845 instance=ExtResource("30_seu75")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0342026, 1.5751466, -2.683641)
+
+[node name="pot4" parent="." unique_id=1383015721 instance=ExtResource("30_seu75")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0342026, 1.5751466, -2.420748)
+
+[node name="pot7" parent="." unique_id=2004317524 instance=ExtResource("30_seu75")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0342026, 1.5751466, -1.6396052)
+
+[node name="pot6" parent="." unique_id=591759611 instance=ExtResource("30_seu75")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0342026, 1.5751466, -1.9024981)
+
+[node name="pot5" parent="." unique_id=816507805 instance=ExtResource("30_seu75")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0342026, 1.5751466, -2.1692255)
+
+[node name="breadniza2" parent="." unique_id=1666724243 instance=ExtResource("31_htxhm")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.0250626, 2.3219004, -2.7388513)
+
+[node name="glass2" parent="." unique_id=548978868 instance=ExtResource("33_jq2sk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6164951, 1.1082486, -1.708304)
+
+[node name="glass3" parent="." unique_id=108008862 instance=ExtResource("33_jq2sk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1859376, 1.1082486, -2.0798838)
+
+[node name="glass7" parent="." unique_id=1208028492 instance=ExtResource("33_jq2sk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7012588, 1.1082486, -0.5596359)
+
+[node name="glass6" parent="." unique_id=879674109 instance=ExtResource("33_jq2sk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2707014, 1.1082486, -0.40890363)
+
+[node name="glass5" parent="." unique_id=1073502710 instance=ExtResource("33_jq2sk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6564706, 1.1082486, -0.061907426)
+
+[node name="glass4" parent="." unique_id=1816133959 instance=ExtResource("33_jq2sk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6164951, 1.1125681, -2.230616)
+
+[node name="samovar2" parent="." unique_id=379469020 instance=ExtResource("34_4k2k6")]
+transform = Transform3D(-0.8660254, 0, -0.50000006, 0, 1, 0, 0.50000006, 0, -0.8660254, 2.9717622, 1.0766236, -0.44046658)
+
+[node name="metal_box_oats2" parent="." unique_id=143888859 instance=ExtResource("36_0cp0l")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.935164, 1.9618884, -2.587346)
+
+[node name="metal_box_groats2" parent="." unique_id=445645499 instance=ExtResource("37_d2t1y")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.935164, 1.9618884, -2.2915926)
+
+[node name="metal_box_semolina2" parent="." unique_id=113450319 instance=ExtResource("38_gngh3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.935164, 1.9618884, -1.9804097)
+
+[node name="metal_box_flour2" parent="." unique_id=1929315953 instance=ExtResource("39_0n3wm")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.935164, 1.9618884, -2.8784297)
+
+[node name="metal_box_rice2" parent="." unique_id=1366822682 instance=ExtResource("40_qnost")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.935164, 1.9618884, -1.6719584)
+
+[node name="metal_box_sugar2" parent="." unique_id=1016397162 instance=ExtResource("41_wnkbs")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.935164, 1.9618884, -2.8784297)
+
+[node name="fork2" parent="." unique_id=1452896135 instance=ExtResource("42_d2t1y")]
+transform = Transform3D(0.00356099, 0, 0.9999937, 0, 1, 0, -0.9999937, 0, 0.00356099, -0.5526711, 1.1275687, -0.5599633)
+
+[node name="fork3" parent="." unique_id=1065768019 instance=ExtResource("42_d2t1y")]
+transform = Transform3D(0.25537783, 0, -0.9668414, 0, 1, 0, 0.9668414, 0, 0.25537783, -1.3136212, 1.1212952, -0.07251923)
+
+[node name="fork7" parent="." unique_id=33271640 instance=ExtResource("42_d2t1y")]
+transform = Transform3D(-0.983452, 0, 0.18116942, 0, 1, 0, -0.18116942, 0, -0.983452, -1.0911925, 1.133398, -2.1554732)
+
+[node name="fork6" parent="." unique_id=712271 instance=ExtResource("42_d2t1y")]
+transform = Transform3D(-0.25359237, 0, 0.9673112, 0, 1, 0, -0.9673112, 0, -0.25359237, -0.5586642, 1.1272825, -2.1594107)
+
+[node name="fork5" parent="." unique_id=1972758397 instance=ExtResource("42_d2t1y")]
+transform = Transform3D(-0.18116947, 0, -0.98345196, 0, 1, 0, 0.98345196, 0, -0.18116947, -1.347057, 1.1247658, -1.5850855)
+
+[node name="fork4" parent="." unique_id=1711708242 instance=ExtResource("42_d2t1y")]
+transform = Transform3D(0.99999374, 0, -0.0035609454, 0, 1, 0, 0.0035609454, 0, 0.99999374, -0.77728343, 1.1244627, -0.09910422)
+
+[node name="plate22" parent="." unique_id=717634501 instance=ExtResource("43_gngh3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.44362178, 1.1039368, -0.36524358)
+
+[node name="plate32" parent="." unique_id=1287882497 instance=ExtResource("43_gngh3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8682268, 1.0670561, 0.20524892)
+
+[node name="cookie2" parent="plate32" unique_id=437807764 instance=ExtResource("63_uatky")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06358814, 0.023798347, -0.023850113)
+
+[node name="cookie3" parent="plate32" unique_id=1992300916 instance=ExtResource("63_uatky")]
+transform = Transform3D(0.8621453, -0.16799384, -0.4779995, -0.02037865, 0.9311693, -0.3640172, 0.5062511, 0.3235767, 0.7993797, 0.03104639, 0.030260801, 0.04838592)
+
+[node name="vatrushka2" parent="plate32" unique_id=1469233263 instance=ExtResource("45_rqtf5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009609699, 0.021641493, -0.07224122)
+
+[node name="vatrushka3" parent="plate32" unique_id=1923312406 instance=ExtResource("45_rqtf5")]
+transform = Transform3D(0.8944715, -0.27990115, 0.34867784, 0.31649163, 0.947194, -0.051543683, -0.3158385, 0.15645802, 0.93582416, -0.0567317, 0.035371304, 0.018357575)
+
+[node name="plate31" parent="." unique_id=623425654 instance=ExtResource("43_gngh3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.51084757, 1.1039368, -0.97207975)
+
+[node name="pirozhok12" parent="plate31" unique_id=714294540 instance=ExtResource("64_rqtf5")]
+transform = Transform3D(0.6591905, 0, -0.751976, 0, 1, 0, 0.751976, 0, 0.6591905, 0.07963967, 0.028041959, -0.046094656)
+
+[node name="pirozhok13" parent="plate31" unique_id=936831982 instance=ExtResource("64_rqtf5")]
+transform = Transform3D(0.6591905, 0, -0.751976, 0, 1, 0, 0.751976, 0, 0.6591905, 0.047702312, 0.028041959, 0.017391145)
+
+[node name="pirozhok22" parent="plate31" unique_id=2005801927 instance=ExtResource("65_1vm84")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.061326623, 0.028041959, 0.008173525)
+
+[node name="pirozhok23" parent="plate31" unique_id=636272953 instance=ExtResource("65_1vm84")]
+transform = Transform3D(0.75664896, 0, -0.65382135, 0, 1, 0, 0.65382135, 0, 0.75664896, -0.061326623, 0.028041959, -0.067605615)
+
+[node name="pirozhok32" parent="plate31" unique_id=1114857726 instance=ExtResource("66_wu3dr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0011775494, 0.02804184, 0.092318594)
+
+[node name="pirozhok33" parent="plate31" unique_id=293842649 instance=ExtResource("66_wu3dr")]
+transform = Transform3D(0.98392564, 0.17857872, 0, -0.17857872, 0.98392564, 0, 0, 0, 1, 0.0011775494, 0.046471357, -0.04357934)
+
+[node name="plate28" parent="." unique_id=1295452010 instance=ExtResource("43_gngh3")]
+transform = Transform3D(0.64414304, 0, -0.76490504, 0, 1, 0, 0.76490504, 0, 0.64414304, -0.6683947, 1.1039368, -1.4774224)
+
+[node name="bread_0012" parent="plate28" unique_id=497964824 instance=ExtResource("44_6iyjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07838029, 0.018210053, -0.00035899878)
+
+[node name="bread_0013" parent="plate28" unique_id=172203465 instance=ExtResource("44_6iyjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016943485, 0.018210053, -0.00035899878)
+
+[node name="bread_0014" parent="plate28" unique_id=2003902467 instance=ExtResource("44_6iyjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.047477096, 0.018210053, -0.00035899878)
+
+[node name="bread_0015" parent="plate28" unique_id=221511531 instance=ExtResource("44_6iyjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05038619, 0.039852977, -0.00035899878)
+
+[node name="bread_0016" parent="plate28" unique_id=1621505330 instance=ExtResource("44_6iyjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01561895, 0.04158771, -0.00035899878)
+
+[node name="bread_0017" parent="plate28" unique_id=1530934656 instance=ExtResource("44_6iyjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019080698, 0.06883311, -0.00035905838)
+
+[node name="plate29" parent="." unique_id=1555229570 instance=ExtResource("43_gngh3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8702715, 1.1039368, -1.8549953)
+
+[node name="sausage_0012" parent="plate29" unique_id=269719729 instance=ExtResource("45_4w656")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0016900897, 0.02712977, 0.0012654066)
+
+[node name="plate30" parent="." unique_id=897898048 instance=ExtResource("43_gngh3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.91154325, 1.1039368, -0.34440935)
+
+[node name="cheese_0012" parent="plate30" unique_id=637841076 instance=ExtResource("54_e71vb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0025331378, 0.023483038, 0.0031987429)
+
+[node name="plate27" parent="." unique_id=936135922 instance=ExtResource("43_gngh3")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.40541595, 1.1039373, -1.9930614)
+
+[node name="plate26" parent="." unique_id=1195018833 instance=ExtResource("43_gngh3")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.888251, 1.103937, -2.2328553)
+
+[node name="plate25" parent="." unique_id=1992023237 instance=ExtResource("43_gngh3")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -1.4270191, 1.1039368, -1.8766855)
+
+[node name="plate23" parent="." unique_id=875365113 instance=ExtResource("43_gngh3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9823899, 1.103937, -0.0090737045)
+
+[node name="plate24" parent="." unique_id=1157853140 instance=ExtResource("43_gngh3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.465225, 1.1039373, -0.24886765)
+
+[node name="condensed_milk2" parent="." unique_id=743459001 instance=ExtResource("44_gngh3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8382907, 1.2134544, -1.9295871)
+
+[node name="plate_fill2_olivier_salad2" parent="." unique_id=609320435 instance=ExtResource("45_hrvbo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0156939, 1.1175978, -0.68784505)
+
+[node name="spoon2" parent="plate_fill2_olivier_salad2" unique_id=41468803 instance=ExtResource("53_4w656")]
+transform = Transform3D(1, 0, 0, 0, 0.9080556, 0.41884995, 0, -0.41884995, 0.9080556, -0.027443409, 0.09455526, 0.08183378)
+
+[node name="salad_bowl_herring_under_fur_coat2" parent="." unique_id=974294416 instance=ExtResource("46_uypp3")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -0.8698087, 1.0952846, -1.2033826)
+
+[node name="plate_fill1_mashed_potatoes2" parent="." unique_id=1350711685 instance=ExtResource("47_blkrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.99102813, 1.1405811, -1.4576917)
+
+[node name="spoon3" parent="plate_fill1_mashed_potatoes2" unique_id=1831411162 instance=ExtResource("53_4w656")]
+transform = Transform3D(0.6698149, -0.31100783, 0.67425686, 0, 0.9080556, 0.41884992, -0.74252814, -0.2805519, 0.60822916, 0.11591363, 0.1253866, 0.054765582)
+
+[node name="plate12" parent="." unique_id=1928671806 instance=ExtResource("48_abqjc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1879107, 1.1312854, -1.0944396)
+
+[node name="cutlet_0012" parent="plate12" unique_id=429964357 instance=ExtResource("49_6iyjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02657187, 0.05049336, 0.07036543)
+
+[node name="cutlet7" parent="plate12" unique_id=1827383165 instance=ExtResource("50_4w656")]
+transform = Transform3D(0.9426376, -0.33381784, 0, 0.33381784, 0.9426376, 0, 0, 0, 1, 0.08081555, 0.030207276, -0.043178916)
+
+[node name="cutlet6" parent="plate12" unique_id=1383707765 instance=ExtResource("50_4w656")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023167968, 0.035259724, -0.058896065)
+
+[node name="cutlet_0014" parent="plate12" unique_id=1108124014 instance=ExtResource("49_6iyjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02657187, 0.05049336, -0.08804774)
+
+[node name="cutlet2" parent="plate12" unique_id=1431834548 instance=ExtResource("50_4w656")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023167968, 0.035259724, 0.05704677)
+
+[node name="cutlet5" parent="plate12" unique_id=9381258 instance=ExtResource("50_4w656")]
+transform = Transform3D(0.9426376, -0.33381784, 0, 0.33381784, 0.9426376, 0, 0, 0, 1, 0.09371686, 0.030207276, -0.017694712)
+
+[node name="cutlet4" parent="plate12" unique_id=963840405 instance=ExtResource("50_4w656")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035547733, 0.046660185, -0.0051110983)
+
+[node name="cutlet_0013" parent="plate12" unique_id=685582226 instance=ExtResource("49_6iyjs")]
+transform = Transform3D(-0.9998994, 0, -0.014183673, 0, 1, 0, 0.014183673, 0, -0.9998994, 0.02657187, 0.05049336, -0.020066261)
+
+[node name="cutlet3" parent="plate12" unique_id=810662686 instance=ExtResource("50_4w656")]
+transform = Transform3D(0.8913662, -0.315661, 0.3253067, 0.33381784, 0.9426376, 0, -0.30664635, 0.10859318, 0.94560856, 0.077884555, 0.039912105, 0.04860151)
+
+[node name="sprats_opened2" parent="." unique_id=142142438 instance=ExtResource("51_uypp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7451973, 1.1271707, -0.78621817)
+
+[node name="saucepan_0012" parent="." unique_id=1937343979 instance=ExtResource("56_vke2r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9571705, -2.3841858e-07, -3.7829359)
+
+[node name="saucepan2" parent="." unique_id=2085502441 instance=ExtResource("57_uit24")]
+transform = Transform3D(0.8441178, 0, -0.53615767, 0, 1, 0, 0.53615767, 0, 0.8441178, 2.460948, 0, -3.9350226)
+
+[node name="ladle2" parent="." unique_id=118657351 instance=ExtResource("58_ruth0")]
+transform = Transform3D(0.35580382, 0, -0.93456066, 0, 1, 0, 0.93456066, 0, 0.35580382, 2.7461257, 0.8982072, -2.701808)
+
+[node name="bread_box_0012" parent="." unique_id=2013773257 instance=ExtResource("59_uit24")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.0175357, 2.3247938, -1.9467009)
+
+[node name="bread_0012" parent="." unique_id=1543858613 instance=ExtResource("44_6iyjs")]
+transform = Transform3D(0.74213874, 0, 0.6702463, 0, 1, 0, -0.6702463, 0, 0.74213874, 2.903593, 2.355463, -1.7362769)
+
+[node name="bread_0013" parent="." unique_id=1988961209 instance=ExtResource("44_6iyjs")]
+transform = Transform3D(0.74213874, 0, 0.6702463, 0, 1, 0, -0.6702463, 0, 0.74213874, 2.9147506, 2.388271, -1.7461579)
+
+[node name="tea2" parent="." unique_id=356808983 instance=ExtResource("60_pjyto")]
+transform = Transform3D(-0.9752975, 0, 0.22089534, 0, 1, 0, -0.22089534, 0, -0.9752975, 3.0956228, 1.0842655, -0.028670698)
+
+[node name="tea3" parent="." unique_id=1007568214 instance=ExtResource("60_pjyto")]
+transform = Transform3D(-0.077747345, 0, -0.99697316, 0, 1, 0, 0.99697316, 0, -0.077747345, 3.083055, 1.0842655, -0.21560536)
+
+[node name="basin2" parent="." unique_id=1242668701 instance=ExtResource("61_sm6fg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4779272, -0.011297166, -3.4560242)
+
+[node name="candy2" parent="." unique_id=1949651215 instance=ExtResource("62_b17eg")]
+transform = Transform3D(0.8379864, 0, -0.5456911, 0, 1, 0, 0.5456911, 0, 0.8379864, 2.9150746, 1.087069, -0.17385504)
+
+[node name="candy3" parent="." unique_id=692947706 instance=ExtResource("62_b17eg")]
+transform = Transform3D(-0.13404727, 0, 0.9909749, 0, 1, 0, -0.9909749, 0, -0.13404727, 2.87685, 1.087069, -0.10574848)
+
+[node name="candy4" parent="." unique_id=777358546 instance=ExtResource("62_b17eg")]
+transform = Transform3D(-0.6246318, 0, -0.78091943, 0, 1, 0, 0.78091943, 0, -0.6246318, 2.7854254, 1.087069, -0.15096876)
+
+[node name="candy5" parent="." unique_id=1153776255 instance=ExtResource("62_b17eg")]
+transform = Transform3D(0.9192443, 0, 0.39368764, 0, 1, 0, -0.39368764, 0, 0.9192443, 2.8030295, 1.087069, -0.072315075)
+
+[node name="candy6" parent="." unique_id=1612786952 instance=ExtResource("62_b17eg")]
+transform = Transform3D(0.8379864, 0, -0.5456911, 0, 1, 0, 0.5456911, 0, 0.8379864, 2.800385, 1.087069, -0.23515314)
+
+[node name="teapot3" parent="." unique_id=828785735 instance=ExtResource("32_htxhm")]
+transform = Transform3D(0.74417174, 0, 0.6679883, 0, 1, 0, -0.6679883, 0, 0.74417174, 3.1026838, 1.0817587, 0.22237526)
+
+[node name="sugar_bowl3" parent="." unique_id=450745958 instance=ExtResource("33_4lmeg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1449394, 1.0858598, 0.3952098)
+
+[node name="light2" parent="." unique_id=918302444 instance=ExtResource("68_1vm84")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38283384, 3.5781999, -0.4201187)

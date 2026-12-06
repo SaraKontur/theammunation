@@ -1,0 +1,42 @@
+[gd_scene format=4 uid="uid://b3sgw1ghflw2o"]
+
+[ext_resource type="Material" uid="uid://delwn8dyaq8xb" path="res://assets/materials/main_material.tres" id="1_hn7js"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ksooj"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_222k7"]
+_surfaces = [{
+"aabb": AABB(-0.09787379, -0.000104397535, -0.046159748, 0.19574758, 0.36415488, 0.092319496),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ruapf"]
+resource_name = "sol_Cube_030"
+_surfaces = [{
+"aabb": AABB(-0.09787379, -0.000104397535, -0.046159748, 0.19574758, 0.36415488, 0.092319496),
+"attribute_data": PackedByteArray("ndHxf6DZ/1+d0f9foNnxfyzSHoAcwC1gLNItYBzAHoDN2R6AytEtYM3ZLWDK0R6AHdIegA3ALWAd0i1gDcAegCTfA2b92A5zJN8Oc/3YA2Yk3w5z/dgDZiTfA2b92A5z"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ksooj"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAAAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAP+//////////7//////AAD/v///AAD///+///8AAP//AIAAAP////8AgP///////wCAAAAAAP//AIAAAAAAAACqKv//AAD//6oq//8AAAAAqioAAAAA//+qKv////8AAFTVAAD/////VNUAAP//AABU1f///////1TV/z//f/8//3//P/9//z//f/9/////f////3////9/////fwAA/38AAP9/AAD/fwAA/3////9/////f////3///1RVVFVUVVRVVFVUVVRVVFVU1aoqVNWqKlTVqipU1aoq")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_222k7")
+
+[node name="sol2" type="Node3D" unique_id=1449846618]
+
+[node name="sol" type="MeshInstance3D" parent="." unique_id=525897415]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+material_override = ExtResource("1_hn7js")
+mesh = SubResource("ArrayMesh_ruapf")

@@ -1,0 +1,45 @@
+[gd_scene format=4 uid="uid://b4qkmgb47ekpx"]
+
+[ext_resource type="Material" path="res://assets/materials/main_material.tres" id="1_h7wvc"]
+[ext_resource type="PackedScene" path="res://assets/scenes/food/canned_food.tscn" id="2_go46s"]
+
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w1407"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_pv3m4"]
+_surfaces = [{
+"aabb": AABB(-0.0828133, 0.18358317, -0.08281321, 0.1656266, 1e-05, 0.16562662),
+"format": 34896613377,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAQADAAQAAwAAAAUABQAAAAYAAwAFAAcA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("/38AAP//AAD//wAA/38AAIHaAACB2gAA/38AAAAAAACB2gAAfSUAAAAAAAD/fwAAfSUAAIHaAAB9JQAAfSUAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_o813v"]
+resource_name = "conservi_tushonka_Cube_048"
+_surfaces = [{
+"aabb": AABB(-0.0828133, 0.18358317, -0.08281321, 0.1656266, 1e-05, 0.16562662),
+"attribute_data": PackedByteArray("LsCHUnTFWFBdwlhQo8eeVaPHh1Jdws1XLsCeVXTFzVc="),
+"format": 34896613399,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAQADAAQAAwAAAAUABQAAAAYAAwAFAAcA"),
+"material": SubResource("StandardMaterial3D_w1407"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("/38AAP//NjP//wAA/382M4HaAACB2jYz/38AAAAANjOB2gAAfSU2MwAAAAD/fzYzfSUAAIHaNjN9JQAAfSU2M2PbyTZj28k2Y9vJNmPbyTZj28g2Y9vJNmPbyDZj28k2")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_pv3m4")
+
+[node name="conservi_tushonka2" type="Node3D" unique_id=108047232]
+
+[node name="conservi_tushonka" type="MeshInstance3D" parent="." unique_id=1738887741]
+material_override = ExtResource("1_h7wvc")
+mesh = SubResource("ArrayMesh_o813v")
+
+[node name="conservi2" parent="." unique_id=50096939 instance=ExtResource("2_go46s")]

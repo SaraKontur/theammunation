@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bxwxmey6w3i0h"]
+
+[ext_resource type="PackedScene" path="res://assets/meshes/pack1/closet.glb" id="1_osc8r"]
+[ext_resource type="Material" path="res://assets/materials/closet.tres" id="2_klwhb"]
+[ext_resource type="Material" path="res://assets/materials/glass.tres" id="3_1h8d8"]
+
+[node name="closet2" unique_id=492306986 instance=ExtResource("1_osc8r")]
+
+[node name="closet" parent="." index="0" unique_id=371847363]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 0, 0)
+surface_material_override/0 = ExtResource("2_klwhb")
+surface_material_override/1 = ExtResource("3_1h8d8")
