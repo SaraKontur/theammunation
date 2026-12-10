@@ -11,14 +11,16 @@ config_version=5
 [application]
 
 config/name="vadim"
-run/main_scene="uid://cnuvpbnqtn0se"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 run/frame_delay_msec=4
-config/icon="res://test/icon.svg"
 
 [audio]
 
-buses/default_bus_layout="uid://1k1qgyvru1s"
+buses/default_bus_layout=""
+
+[autoload]
+
+ShopManager="*uid://d0ptpmc6wuh58"
 
 [display]
 
@@ -27,13 +29,6 @@ window/size/viewport_height=270
 window/size/window_width_override=1280
 window/size/window_height_override=720
 window/stretch/mode="viewport"
-
-[file_customization]
-
-folder_colors={
-"res://test/": "gray",
-"res://tests_maps/": "orange"
-}
 
 [filesystem]
 

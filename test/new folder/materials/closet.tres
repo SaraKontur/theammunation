@@ -1,7 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://rnih2x38l13"]
-
-[ext_resource type="Texture2D" path="res://assets/textures/pack1/sofa&sideboard.png" id="1_6las0"]
-
-[resource]
-albedo_texture = ExtResource("1_6las0")
-texture_filter = 0
